@@ -1,0 +1,8 @@
+Client (Browser) → Frontend → Backend → Database (MongoDB)
+
+Flow:
+User interacts with UI
+Frontend sends request to backend
+Backend processes request
+Backend communicates with database
+Response returns to frontend
